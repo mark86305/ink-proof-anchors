@@ -1,0 +1,5 @@
+# Ink Proof anchor batch. SHA-256 fingerprints only; no content is published.
+# batch_created_utc 2026-12-09T07:31:54.098Z
+# sha256 size_bytes received_at_utc vault_id
+b0a4b5624bea66fe76588f7a6959129181ed16b0bf0278973696232d86d42fd5 190976 2026-12-09T07:31:45.252Z 01M9CVE98HAZJ7QD811M2BNCNE
+26051a7c56cf100b8ebade19ce477ddae0d0203ac9ff36bf1467b410be6f23a9 308 2026-12-09T07:31:46.153Z 01M9CVEAGH6FNCPZQ4B3QNVSWZ
